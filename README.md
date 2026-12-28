@@ -22,6 +22,7 @@
 | [커머스 검색과 추천 기획 사례](https://github.com/harin-hana/search-recommend-intro) | 같은 검색어와 같은 상품으로 전후를 재는 방법, 임베딩 모델 3종 비교 기준, 추천 오류 유형 |
 | [정책 상담 챗봇과 정책서 자동화 소개](https://github.com/harin-hana/policy-agent-intro) | 원문 근거를 붙여 답하는 RAG 8단계. 고정 50문항에서 틀린 결론 0건. Python, Cloudflare Workers, D1. 코드는 비공개 |
 | [현업 요청 자동 배분 소개](https://github.com/harin-hana/request-routing-intro) | 담당자 추천과 Slack 승인, 티켓 본문 초안. Cloudflare Workers, Jira Automation. 코드는 비공개 |
+| [tistory-mcp](https://github.com/harin-hana/tistory-mcp) | 블로그 관리자 화면을 AI가 읽게 하는 읽기 전용 MCP 서버. Node.js |
 | [Safe League](https://github.com/harin-hana/safe-league-pleos) | 출퇴근길 안전 운전 리그. Pleos Connect 차량용 앱(HMG In-Vehicle App Challenge). Kotlin |
 
 ## 쓰는 도구
