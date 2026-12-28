@@ -19,6 +19,9 @@
 |---|---|
 | [일정과 리소스 도구 소개](https://github.com/harin-hana/pace-intro) | 누가 언제 비는지 한 화면에서 보고, 기간과 투입률을 바꾸면 Jira에 반영되는 도구. 기획, 구현, 배포, 운영을 맡음. React, TypeScript, Cloudflare Workers, D1, Durable Objects. 코드는 비공개 |
 | [GO2FIT 소개](https://github.com/harin-hana/go2fit) | 운동 영상으로 자세를 분석하는 앱. 기획과 화면 설계, Flutter 앱 구현을 맡고, 자세 분석 모델은 학습 기준과 검증을 정해 학습을 이끎. 서버 API와 배포는 함께 기획하고 만듦. 코드는 비공개 |
+| [커머스 검색과 추천 기획 사례](https://github.com/harin-hana/search-recommend-intro) | 같은 검색어와 같은 상품으로 전후를 재는 방법, 임베딩 모델 3종 비교 기준, 추천 오류 유형 |
+| [정책 상담 챗봇과 정책서 자동화 소개](https://github.com/harin-hana/policy-agent-intro) | 원문 근거를 붙여 답하는 RAG 8단계. 고정 50문항에서 틀린 결론 0건. Python, Cloudflare Workers, D1. 코드는 비공개 |
+| [현업 요청 자동 배분 소개](https://github.com/harin-hana/request-routing-intro) | 담당자 추천과 Slack 승인, 티켓 본문 초안. Cloudflare Workers, Jira Automation. 코드는 비공개 |
 | [Safe League](https://github.com/harin-hana/safe-league-pleos) | 출퇴근길 안전 운전 리그. Pleos Connect 차량용 앱(HMG In-Vehicle App Challenge). Kotlin |
 
 ## 쓰는 도구
